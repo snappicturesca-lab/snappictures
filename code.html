@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Book a Session | The Artisanal Studio</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,100..900;1,100..900&amp;family=Manrope:wght@200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-background": "#1c1c19",
+              "primary-fixed": "#ffdbcf",
+              "secondary-fixed-dim": "#d7c3b0",
+              "tertiary-fixed-dim": "#c4c9b1",
+              "on-tertiary": "#ffffff",
+              "error-container": "#ffdad6",
+              "on-secondary": "#ffffff",
+              "secondary-fixed": "#f4dfcb",
+              "on-primary-container": "#fff9f8",
+              "on-primary": "#ffffff",
+              "on-secondary-fixed": "#241a0e",
+              "surface-container-high": "#eae8e3",
+              "on-primary-fixed-variant": "#7a2f10",
+              "on-error": "#ffffff",
+              "on-surface": "#1c1c19",
+              "outline-variant": "#dbc1b8",
+              "surface-dim": "#dcdad5",
+              "primary-fixed-dim": "#ffb59b",
+              "primary-container": "#b35a38",
+              "on-secondary-fixed-variant": "#524436",
+              "on-tertiary-fixed-variant": "#444937",
+              "surface-container-lowest": "#ffffff",
+              "on-primary-fixed": "#380d00",
+              "tertiary-container": "#707561",
+              "surface-variant": "#e5e2dd",
+              "on-secondary-container": "#716252",
+              "tertiary": "#575c49",
+              "primary": "#944222",
+              "inverse-on-surface": "#f3f0eb",
+              "on-surface-variant": "#55433c",
+              "inverse-surface": "#31302d",
+              "on-error-container": "#93000a",
+              "outline": "#88726b",
+              "surface-tint": "#994626",
+              "surface-bright": "#fcf9f4",
+              "on-tertiary-fixed": "#191d0e",
+              "surface-container-highest": "#e5e2dd",
+              "surface-container": "#f0ede9",
+              "inverse-primary": "#ffb59b",
+              "secondary": "#6b5c4c",
+              "surface-container-low": "#f6f3ee",
+              "error": "#ba1a1a",
+              "surface": "#fcf9f4",
+              "secondary-container": "#f4dfcb",
+              "on-tertiary-container": "#f8fce3",
+              "tertiary-fixed": "#e0e5cc",
+              "background": "#fcf9f4"
+            },
+            fontFamily: {
+              "headline": ["Noto Serif"],
+              "body": ["Manrope"],
+              "label": ["Manrope"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      body {
+        background-color: #fcf9f4;
+        color: #1c1c19;
+        font-family: 'Manrope', sans-serif;
+      }
+      .no-scrollbar::-webkit-scrollbar {
+        display: none;
+      }
+      .asymmetric-grid {
+        display: grid;
+        grid-template-columns: repeat(12, 1fr);
+        gap: 1.5rem;
+      }
+    </style>
+</head>
+<body class="bg-surface text-on-surface selection:bg-primary-fixed">
+<!-- Top Navigation Shell -->
+<nav class="w-full top-0 sticky z-50 bg-[#fcf9f4] dark:bg-stone-950">
+<div class="flex justify-between items-center px-8 py-6 max-w-screen-2xl mx-auto">
+<div class="font-serif text-2xl font-light text-[#944222] dark:text-[#B35A38] tracking-tighter">
+                The Artisanal Studio
+            </div>
+<div class="hidden md:flex gap-12 font-serif text-stone-800 dark:text-stone-100 uppercase tracking-widest text-sm">
+<a class="text-[#944222] border-b-2 border-[#944222] pb-1" href="#">Classes</a>
+<a class="text-stone-600 dark:text-stone-400 hover:text-[#944222] transition-colors duration-300" href="#">Studio</a>
+<a class="text-stone-600 dark:text-stone-400 hover:text-[#944222] transition-colors duration-300" href="#">Gallery</a>
+</div>
+<button class="bg-primary text-on-primary px-8 py-3 rounded-xl font-label text-xs uppercase tracking-widest hover:bg-surface-tint transition-all duration-300 shadow-sm">
+                Book Now
+            </button>
+</div>
+</nav>
+<main>
+<!-- Hero Section: Organic Asymmetry -->
+<section class="relative pt-20 pb-32 px-8 max-w-screen-2xl mx-auto overflow-hidden">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-16 items-center">
+<div class="lg:col-span-5 z-10">
+<span class="font-label text-xs uppercase tracking-[0.2em] text-secondary mb-6 block">The Art of Centering</span>
+<h1 class="font-headline text-6xl lg:text-8xl text-on-surface leading-[1.1] -tracking-[0.02em] mb-10">
+                        Shape your <br/><span class="italic text-primary">vision</span> from clay.
+                    </h1>
+<p class="font-body text-lg text-secondary max-w-md leading-relaxed mb-12">
+                        Experience the meditative rhythm of the potter's wheel. Join our guided sessions designed for both the curious beginner and the seasoned artist.
+                    </p>
+<div class="flex items-center gap-8">
+<a class="bg-primary text-on-primary px-10 py-5 rounded-xl font-label text-sm uppercase tracking-widest hover:shadow-lg transition-all flex items-center gap-3" href="#booking-form">
+                            Reserve a Wheel <span class="material-symbols-outlined text-sm">arrow_downward</span>
+</a>
+</div>
+</div>
+<div class="lg:col-span-7 relative">
+<div class="aspect-[4/5] rounded-[2rem] overflow-hidden bg-surface-container-low shadow-2xl relative">
+<img class="w-full h-full object-cover" data-alt="Close up of hands shaping wet clay on a rotating pottery wheel" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCmpPvnz5CrecAD27jU2vCyFyc5M-0SfmO8vQ4KwtHbdHxlwG6sOsahibgGGGse8CAyYEKK9TB4PmlZjf7rfkmpNUU0wUr7YA-_lyfypcyepZkA8abugt3mnM_gq3I8Oi4xATNGeQdRaYuP3sdHvNoxo32kZJ-sA7XkZ54J0kUlZgFEWngE0TlJJ3wHaG55nFxT7Ey6pEtSyQcbtrZVLTgTdyHNugL_B93PZ6b_C-lo_uIwupkq-iKw5KalXRK8eIIb2q6PPDFtmnYb"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/20 to-transparent"></div>
+</div>
+<!-- Decorative element mimicking kiln marks -->
+<div class="absolute -bottom-10 -left-10 w-48 h-48 rounded-full border border-outline-variant/30 hidden lg:block"></div>
+</div>
+</div>
+</section>
+<!-- Booking Section: Tonal Transition -->
+<section class="bg-surface-container-low py-24 px-8" id="booking-form">
+<div class="max-w-screen-xl mx-auto">
+<div class="flex flex-col lg:flex-row gap-20">
+<!-- Left: Details & Process Stepper -->
+<div class="lg:w-1/3">
+<h2 class="font-headline text-4xl mb-8">Studio Sessions</h2>
+<div class="space-y-12 relative">
+<!-- Process Stepper Component -->
+<div class="absolute left-[7px] top-2 bottom-2 w-[1px] bg-outline-variant/20"></div>
+<div class="relative pl-10">
+<div class="absolute left-0 top-1 w-3 h-3 rounded-full bg-tertiary"></div>
+<h4 class="font-label text-xs uppercase tracking-widest text-secondary mb-2">Step 01</h4>
+<h3 class="font-body font-bold text-lg mb-2">Select Your Path</h3>
+<p class="text-sm text-secondary leading-relaxed">Choose between Wheel Throwing 101 for beginners or Intermediate Ceramics for refined techniques.</p>
+</div>
+<div class="relative pl-10">
+<div class="absolute left-0 top-1 w-3 h-3 rounded-full bg-tertiary"></div>
+<h4 class="font-label text-xs uppercase tracking-widest text-secondary mb-2">Step 02</h4>
+<h3 class="font-body font-bold text-lg mb-2">Reserve Your Time</h3>
+<p class="text-sm text-secondary leading-relaxed">We maintain small class sizes to ensure personalized instruction. Only 4 spots per session.</p>
+</div>
+<div class="relative pl-10">
+<div class="absolute left-0 top-1 w-3 h-3 rounded-full bg-tertiary"></div>
+<h4 class="font-label text-xs uppercase tracking-widest text-secondary mb-2">Step 03</h4>
+<h3 class="font-body font-bold text-lg mb-2">Clay &amp; Kiln</h3>
+<p class="text-sm text-secondary leading-relaxed">Materials included. Your pieces will be fired and glazed, ready for pickup in 2 weeks.</p>
+</div>
+</div>
+</div>
+<!-- Right: Booking Form Container -->
+<div class="lg:w-2/3 bg-surface rounded-3xl p-8 lg:p-12 shadow-sm border border-outline-variant/10">
+<form class="space-y-10">
+<!-- Class Selection: Grid -->
+<div>
+<label class="font-label text-xs uppercase tracking-widest text-secondary mb-6 block">Choose a Class Type</label>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<label class="group cursor-pointer relative">
+<input checked="" class="peer sr-only" name="class_type" type="radio"/>
+<div class="p-6 rounded-xl border border-outline-variant/20 bg-surface-container-low peer-checked:bg-surface-bright peer-checked:border-primary peer-checked:ring-1 peer-checked:ring-primary transition-all">
+<div class="flex justify-between items-start mb-4">
+<span class="material-symbols-outlined text-primary" data-icon="blur_circular">blur_circular</span>
+<span class="text-primary font-bold">$85</span>
+</div>
+<h4 class="font-body font-bold text-on-surface">Wheel Throwing 101</h4>
+<p class="text-xs text-secondary mt-2">2.5 Hours • Beginner Friendly</p>
+</div>
+</label>
+<label class="group cursor-pointer relative">
+<input class="peer sr-only" name="class_type" type="radio"/>
+<div class="p-6 rounded-xl border border-outline-variant/20 bg-surface-container-low peer-checked:bg-surface-bright peer-checked:border-primary peer-checked:ring-1 peer-checked:ring-primary transition-all">
+<div class="flex justify-between items-start mb-4">
+<span class="material-symbols-outlined text-primary" data-icon="architecture">architecture</span>
+<span class="text-primary font-bold">$110</span>
+</div>
+<h4 class="font-body font-bold text-on-surface">Intermediate Ceramics</h4>
+<p class="text-xs text-secondary mt-2">3 Hours • Skill Refinement</p>
+</div>
+</label>
+</div>
+</div>
+<!-- Date & Time Row -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<div>
+<label class="font-label text-xs uppercase tracking-widest text-secondary mb-4 block">Select Date</label>
+<div class="relative">
+<input class="w-full bg-surface-container-low border-none rounded-xl py-4 px-6 focus:ring-2 focus:ring-primary/20 focus:bg-surface-bright transition-all font-body text-sm" type="date"/>
+</div>
+</div>
+<div>
+<label class="font-label text-xs uppercase tracking-widest text-secondary mb-4 block">Select Time Slot</label>
+<select class="w-full bg-surface-container-low border-none rounded-xl py-4 px-6 focus:ring-2 focus:ring-primary/20 focus:bg-surface-bright transition-all font-body text-sm appearance-none">
+<option>Morning Session (10:00 AM)</option>
+<option>Afternoon Session (2:00 PM)</option>
+<option>Evening Glow (6:00 PM)</option>
+</select>
+</div>
+</div>
+<!-- Attendee Info -->
+<div class="space-y-4">
+<label class="font-label text-xs uppercase tracking-widest text-secondary mb-2 block">Artist Information</label>
+<input class="w-full bg-surface-container-low border-none rounded-xl py-4 px-6 focus:ring-2 focus:ring-primary/20 focus:bg-surface-bright transition-all font-body text-sm" placeholder="Full Name" type="text"/>
+<input class="w-full bg-surface-container-low border-none rounded-xl py-4 px-6 focus:ring-2 focus:ring-primary/20 focus:bg-surface-bright transition-all font-body text-sm" placeholder="Email Address" type="email"/>
+</div>
+<button class="w-full bg-primary text-on-primary py-5 rounded-xl font-label text-sm uppercase tracking-[0.2em] hover:bg-primary-container transition-all shadow-md" type="submit">
+                                Confirm Booking
+                            </button>
+</form>
+</div>
+</div>
+</div>
+</section>
+<!-- Gallery Section: Bento Style -->
+<section class="py-32 px-8 max-w-screen-2xl mx-auto">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6">
+<div class="max-w-xl">
+<span class="font-label text-xs uppercase tracking-widest text-tertiary mb-4 block">Community Showcase</span>
+<h2 class="font-headline text-5xl leading-tight">Made in the Studio</h2>
+</div>
+<div class="pb-2">
+<a class="text-secondary font-body text-sm underline underline-offset-8 hover:text-primary transition-colors" href="#">Explore the full collection</a>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+<!-- Large Feature -->
+<div class="md:col-span-2 md:row-span-2 relative group overflow-hidden rounded-3xl">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Collection of minimalist handmade ceramic bowls in earth tones" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDE5KswovysWOcax0EAYfxawqLDkODQtscAcsMdUZx2O_ghytgjhe8oSt0PFhj664JNvKieBU_31DJjTket19KgQ6XjoURMHI2jz9AzuMC_pxIKidksezfrEFZuMmmIJYEUW-pr7682IMxRDSGZOPihNVLuOm5WRRTsDyq0ih08Ke_K4LCwqM8UCuBbxc1zWrXp6Iue2VNKLDHIUn9mN8OG01nJb0WvZY9WW9kNgg7DBxWkF2CRaKWqC5pJFh48hJjDS2l-nMioNZlH"/>
+<div class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-8">
+<p class="text-white font-label text-xs uppercase tracking-widest">Handmade Bowls • Elena V.</p>
+</div>
+</div>
+<!-- Small Grid 1 -->
+<div class="relative group overflow-hidden rounded-3xl aspect-square md:aspect-auto">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Detail shot of a glazed ceramic vase with a textured surface" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDEt-_4s4RXYuj68doOMNFhDrkc2YuKNRREMCMfywZ-W7IcBnin2ghNieU0iGQ288VCWbwbpwbg1PqcQmpRCDyGYkhcgZ0TcqaMtRUZsK4RfDo0QpBPMtseJoL8LpIDwy7LQzlQQLmW0Sbgehz7fv3nVHi9-kUYxhvk4qWiXJZyK-54ogcXXM7L-9xNyUNBcV7Gz5Y91Pydx5o2D17Fk1ywS2qW_9X4Mq1LQejEIhbCyCQEUQ9ABukWp75y_8vDuDpWEyVWuqY0Kf1H"/>
+<div class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
+<p class="text-white font-label text-xs uppercase tracking-widest">Textured Vase</p>
+</div>
+</div>
+<!-- Small Grid 2 -->
+<div class="relative group overflow-hidden rounded-3xl aspect-square md:aspect-auto">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Unique sculptural ceramic piece displayed in natural light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAqR4DM8v9bj7-m8JwR2sHVoEIsCpDLhyJsi9m_K9_vZL6nkXBbLivWFgHiFPDq0lUPNzAribdkc6m_NAwYik2NhvWNSGJEzXmi3i6TAma58x7ldHha5_X1xVmXJMCxwOpYFxqZFGaipinmzdIyH1ZV6zpArR5Celj7bRzPSmpYvtDWRczcJo2WwxlnX4kkuE3rmgf_pkMOjkVxjspw22E-EdmJwIu7Mq3h2zMX4OU4LX0WGOhToBtKrjr7rHQjU24BDvuR4gRJgYOv"/>
+<div class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
+<p class="text-white font-label text-xs uppercase tracking-widest">Abstract Form</p>
+</div>
+</div>
+<!-- Wide Piece -->
+<div class="md:col-span-2 relative group overflow-hidden rounded-3xl h-[300px]">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Close up of a shelf filled with unglazed pottery work in progress" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBzg63kInUHoM6ILomwX9gPQOZL8s47Zpk9YmCEwb375repAS2eXtNvM5cvLpUeIPmPlnEpztpM7mGjKAh5taL4ZZ7vgklpzJgzvkDtSllSDTT9UMekK8l1uQtad22GOUbDbzWgK-l92qLYFnrsbyXYMOgNwfVkHPm1HNwp9GPOAzxFeEHGxdhZBEcuKfhYNh3WOCUNa4jyfPv5VNcPWnA86JMBGy68jeBiaeN-ojlmBh1YHVKy-pV9sJWXsz9iUNM5QgpBQ2u0Rngi"/>
+<div class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-8">
+<p class="text-white font-label text-xs uppercase tracking-widest">Drying Greenware • Studio Shelf</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Newsletter / Footer Call to Action -->
+<section class="bg-surface-container-highest py-24 px-8 text-center">
+<div class="max-w-2xl mx-auto">
+<h3 class="font-headline text-3xl mb-6">Stay Centered</h3>
+<p class="font-body text-secondary mb-10 leading-relaxed">Join our mailing list to receive early access to new workshop dates, glaze recipes, and studio stories.</p>
+<div class="flex flex-col sm:flex-row gap-4">
+<input class="flex-grow bg-surface border-none rounded-xl py-4 px-6 focus:ring-2 focus:ring-primary/20 font-body" placeholder="Your email address" type="email"/>
+<button class="bg-secondary text-on-secondary px-8 py-4 rounded-xl font-label text-xs uppercase tracking-widest hover:bg-on-secondary-container transition-all">Subscribe</button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer Shell -->
+<footer class="w-full py-16 px-8 mt-20 bg-[#f6f3ee] dark:bg-stone-900">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-12 max-w-screen-xl mx-auto items-end">
+<div>
+<div class="font-serif text-lg text-stone-800 dark:text-stone-200 mb-6">The Artisanal Studio</div>
+<div class="font-serif text-stone-700 dark:text-stone-300 text-xs tracking-wider space-y-2">
+<p>© 2024 The Digital Kiln. Handcrafted with intention.</p>
+<p>123 Clay Lane, Terra City</p>
+</div>
+</div>
+<div class="flex flex-wrap gap-8 justify-start md:justify-end font-serif text-stone-700 dark:text-stone-300 text-xs tracking-wider uppercase">
+<a class="hover:text-[#944222] underline underline-offset-4 transition-opacity opacity-80 hover:opacity-100" href="#">Instagram</a>
+<a class="hover:text-[#944222] underline underline-offset-4 transition-opacity opacity-80 hover:opacity-100" href="#">Pinterest</a>
+<a class="hover:text-[#944222] underline underline-offset-4 transition-opacity opacity-80 hover:opacity-100" href="#">Contact</a>
+</div>
+</div>
+</footer>
+</body></html>
